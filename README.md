@@ -9,7 +9,7 @@ This project is a **Sales Analysis Dashboard** created using **Excel** (for raw 
 The goal was to transform real-world sales data into clear, actionable insights for business decision-making.
 
 ## KEY FEATURES:
-- **Executive Summary**: Total sales of ₹10.53M, 1000 orders, and an impressive 91.25% profit margin.
+- **Executive Summary**: Total sales of ₹10.53M, 1000 orders, and an impressive profit margin.
 - **Monthly Sales Trend**: Visual breakdown of performance across the year.
 - **Category-wise Sales**: Comparison of Furniture, Electronics, and Office categories.
 - **Product Analysis**: Top 10 products ranked by profitability and contribution.
